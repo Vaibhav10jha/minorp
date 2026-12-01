@@ -1,0 +1,8 @@
+{
+  "name": "MaterialX – Building Material Shop Management System",
+  "description": "Full-stack building material shop management platform for Indian dealers: inventory, GST billing, Udhaar ledgers, Meta WhatsApp payment reminders, labour costing, deliveries, and site accounts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
